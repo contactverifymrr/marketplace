@@ -1,0 +1,96 @@
+body {
+	background-size: 100% 4.5rem !important;
+}
+
+body:has(.catalog-filter) {
+	background-size: 100% 8rem !important;
+}
+
+body .body-bg-top {
+	padding-top: 64px;
+}
+
+body .navbar {
+	min-height: auto;
+	--bs-bg-opacity: 0;
+	background-color: transparent !important;
+}
+
+body > .content, body .main-section {
+	margin-top: 4.5rem !important;
+}
+
+.dropdown-item {
+	color: #FFFFFF !important;
+}
+
+.navbar.scroll {
+	padding: 0;
+}
+
+.navbar-mainnavigation {
+	box-shadow: none !important;
+}
+
+.navbar-mainnavigation .navbar-brand {
+	height: 64px !important;
+}
+
+.navbar-nav .nav-item > .nav-link > span {
+	display: block;
+}
+
+.navbar-default .navbar-toggler,
+.navbar-nav .dropdown-menu,
+.navbar-nav .nav-link,
+.navbar-nav .active > .nav-link  {
+	color: var(--ai-bg) !important;
+}
+
+.navbar-collapse.show,
+.navbar-collapse.collapsing {
+	background-color: var(--ai-primary) !important;
+}
+
+.backendlayout-2_columns_25_75 .maincontent-wrap {
+	order: 2 !important;
+}
+
+.breadcrumb-section {
+	display: none;
+}
+
+.section-column {
+	padding: 0 !important;
+}
+
+.subcontent-wrap .catalog-filter .container-xxl > form {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.subcontent-wrap .catalog-filter .container-xxl > form > section {
+	width: 100%;
+}
+
+@media (min-width: 480px) and (max-width: 991px) {
+	.subcontent-wrap .catalog-filter .container-xxl > form > section {
+		width: 50%;
+	}
+}
+
+.container {
+	max-width: 1320px !important;
+}
+
+.main-section > .aimeos.catalog-filter {
+	position: relative;
+}
+
+.main-section > .aimeos.catalog-filter:first-of-type {
+	z-index: 10;
+}
+
+.aimeos.catalog-home {
+	margin-top: -64px !important;
+}

@@ -1,0 +1,281 @@
+<?xml version="1.0" ?><xliff version="1.0">
+	<file source-language="en" datatype="plaintext" original="messages" date="2015-04-04T14:12:15Z" product-name="aimeos" target-language="ro">
+		<header/>
+		<body>
+			<trans-unit id="mlang_tabs_tab" xml:space="preserve">
+				<source>Aimeos Shop</source>
+				<target>Magazinul Aimeos</target>
+			</trans-unit>
+			<trans-unit id="mlang_labels_tablabel" xml:space="preserve">
+				<source>Aimeos Shop Plugin</source>
+				<target>Plugin pentru magazin Aimeos</target>
+			</trans-unit>
+			<trans-unit id="mlang_labels_tabdescr" xml:space="preserve">
+				<source>Administration Aimeos Shop</source>
+				<target>Administrație Magazin Aimeos</target>
+			</trans-unit>
+
+			<trans-unit id="beusers_site.title" xml:space="preserve">
+				<source>Aimeos shop site</source>
+				<target>Site-ul magazinului Aimeos</target>
+			</trans-unit>
+
+			<trans-unit id="aimeos_catalog-home.title" xml:space="preserve">
+				<source>Shop home page</source>
+				<target>Pagina de pornire a magazinului</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-home.description" xml:space="preserve">
+				<source>Home page component displaying category images and promoted products</source>
+				<target>Componenta paginii de pornire care afișează imagini ale categoriei și produse promovate</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-list.title" xml:space="preserve">
+				<source>Product list view</source>
+				<target>Vizualizarea listei de produse</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-list.description" xml:space="preserve">
+				<source>Product list filtered by parameters and configuration</source>
+				<target>Lista de produse filtrată după parametri și configurație</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-detail.title" xml:space="preserve">
+				<source>Product detail view</source>
+				<target>Vizualizare detalii produs</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-detail.description" xml:space="preserve">
+				<source>Product details for passed parameters or configuration</source>
+				<target>Detalii despre produs pentru parametrii sau configurația transmisă</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-filter.title" xml:space="preserve">
+				<source>Catalog filter</source>
+				<target>Catalog filtru</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-filter.description" xml:space="preserve">
+				<source>Combined search bar for all filters</source>
+				<target>Bară de căutare combinată pentru toate filtrele</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-price.title" xml:space="preserve">
+				<source>Price filter</source>
+				<target>Filtru de preț</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-price.description" xml:space="preserve">
+				<source>Price range filter for facetted search</source>
+				<target>Filtru de gamă de prețuri pentru căutarea fațetată</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-search.title" xml:space="preserve">
+				<source>Text search bar</source>
+				<target>Bară de căutare text</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-search.description" xml:space="preserve">
+				<source>Full text search in product texts</source>
+				<target>Căutarea textului integral în textele produselor</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-tree.title" xml:space="preserve">
+				<source>Category tree</source>
+				<target>Categorie copac</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-tree.description" xml:space="preserve">
+				<source>Expandable category tree</source>
+				<target>Arbore de categorii extensibil</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-attribute.title" xml:space="preserve">
+				<source>Attribute filter</source>
+				<target>Filtru de atribute</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-attribute.description" xml:space="preserve">
+				<source>Facetted search for product attributes</source>
+				<target>Căutare fațetată pentru atributele produsului</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-supplier.title" xml:space="preserve">
+				<source>Supplier filter</source>
+				<target>Furnizor filtru</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-supplier.description" xml:space="preserve">
+				<source>Facetted search for product suppliers</source>
+				<target>Căutare fațetată pentru furnizorii de produse</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-count.title" xml:space="preserve">
+				<source>Product counts</source>
+				<target>Număr de produse</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-count.description" xml:space="preserve">
+				<source>Number of matching products for facet filters</source>
+				<target>Numărul de produse potrivite pentru filtre cu fațete</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-suggest.title" xml:space="preserve">
+				<source>Search suggestions</source>
+				<target>Sugestii de căutare</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-suggest.description" xml:space="preserve">
+				<source>Product suggestions for full text search</source>
+				<target>Sugestii de produse pentru căutarea textului integral</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-stage.title" xml:space="preserve">
+				<source>Stage area</source>
+				<target>Zona scenei</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-stage.description" xml:space="preserve">
+				<source>Breadcrumb and product navigation</source>
+				<target>Breadcrumb și navigarea prin produse</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-session.title" xml:space="preserve">
+				<source>Session content</source>
+				<target>Conținutul sesiunii</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-session.description" xml:space="preserve">
+				<source>User related session for pinned and last seen products</source>
+				<target>Sesiune legată de utilizator pentru produsele fixate și ultimele produse văzute</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-stock.title" xml:space="preserve">
+				<source>Product stock levels</source>
+				<target>Nivelul stocurilor de produse</target>
+			</trans-unit>
+			<trans-unit id="aimeos_catalog-stock.description" xml:space="preserve">
+				<source>Stock level indicators for products</source>
+				<target>Indicatori ai nivelului stocurilor pentru produse</target>
+			</trans-unit>
+			<trans-unit id="aimeos_locale-select.title" xml:space="preserve">
+				<source>Currency switcher</source>
+				<target>Comutator de monedă</target>
+			</trans-unit>
+			<trans-unit id="aimeos_locale-select.description" xml:space="preserve">
+				<source>Switcher for multi-currency sites</source>
+				<target>Comutator pentru site-uri în mai multe valute</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-basket.title" xml:space="preserve">
+				<source>Saved baskets</source>
+				<target>Coșuri salvate</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-basket.description" xml:space="preserve">
+				<source>List of saved baskets by the user</source>
+				<target>Lista coșurilor salvate de utilizator</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-history.title" xml:space="preserve">
+				<source>Order history</source>
+				<target>Istoricul comenzilor</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-history.description" xml:space="preserve">
+				<source>List of orders created by the user</source>
+				<target>Lista comenzilor create de utilizator</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-subscription.title" xml:space="preserve">
+				<source>User subscriptions</source>
+				<target>Abonamente utilizator</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-subscription.description" xml:space="preserve">
+				<source>List of subscriptions created by the user</source>
+				<target>Lista de abonamente create de utilizator</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-review.title" xml:space="preserve">
+				<source>Review products</source>
+				<target>Produse de revizuire</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-review.description" xml:space="preserve">
+				<source>List of products for review by the customer</source>
+				<target>Lista de produse pentru examinarea de către client</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-favorite.title" xml:space="preserve">
+				<source>Favorite products</source>
+				<target>Produse preferate</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-favorite.description" xml:space="preserve">
+				<source>List of favorite products liked by users</source>
+				<target>Lista de produse preferate de utilizatori</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-watch.title" xml:space="preserve">
+				<source>Product watch list</source>
+				<target>Lista de monitorizare a produselor</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-watch.description" xml:space="preserve">
+				<source>List of watched products by the user</source>
+				<target>Lista de produse urmărite de utilizator</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-profile.title" xml:space="preserve">
+				<source>User profile</source>
+				<target>Profilul utilizatorului</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-profile.description" xml:space="preserve">
+				<source>Change profile data by the user</source>
+				<target>Modificarea datelor de profil de către utilizator</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-download.title" xml:space="preserve">
+				<source>Product download</source>
+				<target>Descărcare produs</target>
+			</trans-unit>
+			<trans-unit id="aimeos_account-download.description" xml:space="preserve">
+				<source>Digital downloads of bought products</source>
+				<target>Descărcări digitale ale produselor cumpărate</target>
+			</trans-unit>
+			<trans-unit id="aimeos_basket-standard.title" xml:space="preserve">
+				<source>Shopping cart</source>
+				<target>Coș de cumpărături</target>
+			</trans-unit>
+			<trans-unit id="aimeos_basket-standard.description" xml:space="preserve">
+				<source>Full-featured shopping cart</source>
+				<target>Coș de cumpărături cu funcții complete</target>
+			</trans-unit>
+			<trans-unit id="aimeos_basket-small.title" xml:space="preserve">
+				<source>Small basket</source>
+				<target>Coș mic</target>
+			</trans-unit>
+			<trans-unit id="aimeos_basket-small.description" xml:space="preserve">
+				<source>Small basket for all content pages</source>
+				<target>Coș mic pentru toate paginile de conținut</target>
+			</trans-unit>
+			<trans-unit id="aimeos_basket-related.title" xml:space="preserve">
+				<source>Related products</source>
+				<target>Produse conexe</target>
+			</trans-unit>
+			<trans-unit id="aimeos_basket-related.description" xml:space="preserve">
+				<source>Products related to the ones in the basket</source>
+				<target>Produse legate de cele din coș</target>
+			</trans-unit>
+			<trans-unit id="aimeos_basket-bulk.title" xml:space="preserve">
+				<source>Bulk order</source>
+				<target>Comandă în vrac</target>
+			</trans-unit>
+			<trans-unit id="aimeos_basket-bulk.description" xml:space="preserve">
+				<source>Product bulk order form</source>
+				<target>Formular de comandă de produse în vrac</target>
+			</trans-unit>
+			<trans-unit id="aimeos_checkout-standard.title" xml:space="preserve">
+				<source>Checkout process</source>
+				<target>Procesul de checkout</target>
+			</trans-unit>
+			<trans-unit id="aimeos_checkout-standard.description" xml:space="preserve">
+				<source>Checkout forms to collect user and order data</source>
+				<target>Formulare de plată pentru a colecta datele utilizatorului și ale comenzii</target>
+			</trans-unit>
+			<trans-unit id="aimeos_checkout-confirm.title" xml:space="preserve">
+				<source>Checkout confirmation</source>
+				<target>Confirmare checkout</target>
+			</trans-unit>
+			<trans-unit id="aimeos_checkout-confirm.description" xml:space="preserve">
+				<source>Thank you and order confirmation</source>
+				<target>Vă mulțumim și confirmarea comenzii</target>
+			</trans-unit>
+			<trans-unit id="aimeos_checkout-update.title" xml:space="preserve">
+				<source>Order update</source>
+				<target>Actualizarea comenzii</target>
+			</trans-unit>
+			<trans-unit id="aimeos_checkout-update.description" xml:space="preserve">
+				<source>Asynchronous payment and delivery updates</source>
+				<target>Actualizări asincrone ale plăților și livrărilor</target>
+			</trans-unit>
+			<trans-unit id="aimeos_jsonapi.title" xml:space="preserve">
+				<source>JSON REST API</source>
+				<target>JSON REST API</target>
+			</trans-unit>
+			<trans-unit id="aimeos_jsonapi.description" xml:space="preserve">
+				<source>Endpoint for the Aimeos HTTP REST API in JSON format</source>
+				<target>Punct final pentru Aimeos HTTP REST API în format JSON</target>
+			</trans-unit>
+			<trans-unit id="aimeos_supplier-detail.title" xml:space="preserve">
+				<source>Supplier detail view</source>
+				<target>Vizualizare detaliată a furnizorului</target>
+			</trans-unit>
+			<trans-unit id="aimeos_supplier-detail.description" xml:space="preserve">
+				<source>Supplier details for passed parameters or configuration</source>
+				<target>Detalii furnizor pentru parametrii sau configurația transmisă</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

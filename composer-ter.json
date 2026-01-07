@@ -1,0 +1,59 @@
+{
+	"name": "aimeos/aimeos-typo3",
+	"description": "Professional, full-featured and high performance TYPO3 e-commerce extension for online shops and complex B2B projects",
+	"keywords": ["aimeos", "TYPO3", "e-commerce", "ecommerce", "B2B", "shop", "portal", "market place"],
+	"homepage": "https://www.aimeos.org",
+	"type": "typo3-cms-extension",
+	"license": "LGPL-3.0-or-later",
+	"support": {
+		"source": "https://github.com/aimeos/aimeos-typo3",
+		"issues": "https://github.com/aimeos/aimeos-typo3/issues",
+		"forum": "https://aimeos.org/help",
+		"wiki": "https://aimeos.org/docs"
+	},
+	"minimum-stability": "dev",
+	"prefer-stable": true,
+	"require": {
+		"php": "^8.1",
+		"aimeos/ai-admin-jqadm": "dev-master",
+		"aimeos/ai-admin-graphql": "dev-master",
+		"aimeos/ai-admin-jsonadm": "dev-master",
+		"aimeos/ai-controller-jobs": "dev-master",
+		"aimeos/ai-client-jsonapi": "dev-master",
+		"aimeos/ai-client-html": "dev-master",
+		"aimeos/ai-typo3": "dev-master"
+	},
+	"replace": {
+		"aimeos/aimeos-typo3": "self.version",
+		"typo3-ter/aimeos": "self.version"
+	},
+	"autoload": {
+		"classmap": ["Classes"],
+		"psr-4": {
+			"Aimeos\\Aimeos\\": "Classes"
+		}
+	},
+	"config": {
+		"vendor-dir": "Resources/Libraries",
+		"platform": {
+			"php": "8.1"
+		},
+		"allow-plugins": {
+			"typo3/cms-composer-installers": false,
+			"typo3/class-alias-loader": false
+		}
+	},
+	"extra": {
+		"installer-paths": {
+			"Resources/Private/Extensions/{$name}/": ["type:aimeos-extension"]
+		},
+		"typo3/cms": {
+			"extension-key": "aimeos"
+		}
+	},
+	"scripts": {
+		"post-update-cmd": [
+			"cp -r Resources/Libraries/aimeos/ai-client-html/themes/client/html/* Resources/Public/Themes/"
+		]
+	}
+}
